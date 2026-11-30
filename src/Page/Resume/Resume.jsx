@@ -12,7 +12,7 @@ import { skillCategoryData } from "@/data/skillsData"
 import { PROJECTS, localizeProject } from "@/Page/Projects/projectsData"
 
 // The projects worth a recruiter's 30 seconds, in this order.
-const RESUME_PROJECTS = ["uzfixcar", "zukko-crm", "zukko-backend", "studance-crm", "studance-backend", "gap-bot"]
+const RESUME_PROJECTS = ["uzfixcar", "vira-ai", "zukko-crm", "zukko-backend", "studance-crm", "studance-backend", "gap-bot"]
 
 // "example.com/path" — full URLs are printed as text so they stay readable on paper.
 const prettyUrl = (url) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")
@@ -130,8 +130,13 @@ export default function Resume() {
                     <Link to={`/projects/${p.id}`} className="text-[15px] font-bold text-white hover:text-accent">
                       {p.title}
                     </Link>
+                    {p.users && (
+                      <span className="rounded-full border border-accent/40 px-2 py-0.5 text-[11.5px] font-semibold text-accent">
+                        {t("PROJECT_USERS", { count: p.users })}
+                      </span>
+                    )}
                     {p.tech?.length > 0 && (
-                      <span className="text-[12px] text-white/50">{p.tech.slice(0, 5).join(" · ")}</span>
+                      <span className="ml-auto text-[12px] text-white/50">{p.tech.slice(0, 5).join(" · ")}</span>
                     )}
                   </div>
                   <ProjectUrl href={projectLink(p)} />

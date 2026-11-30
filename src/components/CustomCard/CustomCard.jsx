@@ -1,6 +1,6 @@
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
-import { FiArrowUpRight } from "react-icons/fi";
+import { FiArrowUpRight, FiUsers } from "react-icons/fi";
 import { GlassPanel } from "@/components/common/GlassPanel";
 import { Badge } from "@/components/ui/badge";
 import { useReveal } from "@/hooks/useReveal";
@@ -16,7 +16,7 @@ import { AiBadge } from "./AiBadge";
 function CustomCard({ project, onOpen }) {
     const { t } = useTranslation();
     const revealRef = useReveal();
-    const { img, title, desc, tech, techTotal, link, badge } = project;
+    const { img, title, desc, tech, techTotal, link, badge, users } = project;
 
     const visibleTech = tech.slice(0, 4);
     const extraCount = techTotal - visibleTech.length;
@@ -58,6 +58,11 @@ function CustomCard({ project, onOpen }) {
             <p className="mb-1 text-[12.5px] leading-tight font-bold text-white sm:text-[15px]">
                 {title}
             </p>
+            {users && (
+                <span className="mb-1.5 inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[9.5px] font-semibold text-accent sm:text-[11px]">
+                    <FiUsers size={11} /> {t("PROJECT_USERS", { count: users })}
+                </span>
+            )}
 
             {/* Truncated description — 3 lines (2 on mobile) */}
             <p className="mb-2 line-clamp-2 text-[10.5px] leading-[1.55] text-white/50 sm:mb-3 sm:line-clamp-3 sm:text-xs">

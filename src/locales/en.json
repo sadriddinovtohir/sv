@@ -207,6 +207,7 @@
   "RESUME_PROJECTS": "Key projects",
   "RESUME_OTHER_PROJECTS": "Other projects",
   "RESUME_ONLINE": "Online resume",
+  "PROJECT_USERS": "{{count}} users",
   "RESUME_EDUCATION": "Education",
   "RESUME_EDUCATION_TEXT": "IT Park and Najot Ta'lim — frontend development; then self-directed study of backend, databases, mobile and DevOps.",
   "GITHUB_TITLE": "GitHub & GitLab",

@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Seo } from "@/components/common/Seo";
 import { Link, useParams } from "react-router-dom";
 import { FaGithub, FaGitlab, FaTelegram } from "react-icons/fa";
-import { FiArrowLeft, FiExternalLink, FiKey, FiPause, FiSend, FiServer } from "react-icons/fi";
+import { FiArrowLeft, FiExternalLink, FiKey, FiPause, FiSend, FiServer, FiUsers } from "react-icons/fi";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { GlassPanel } from "@/components/common/GlassPanel";
@@ -43,7 +43,7 @@ export default function ProjectDetail() {
 
     if (!project) return <Notfound />;
 
-    const { img, title, desc, tech, techTotal, stack, giturl, gitlab, api, link, badge, demoAccess, pendingDeploy, paused, telegramContact } = project;
+    const { img, title, desc, tech, techTotal, stack, giturl, gitlab, api, link, badge, users, demoAccess, pendingDeploy, paused, telegramContact } = project;
     // `href` banners open Telegram directly instead of the prefilled contact form.
     const banner = telegramContact
         ? { icon: <FaTelegram size={18} />, prefix: "PROJECT_TELEGRAM_CONTACT", href: TELEGRAM_CONTACT }
@@ -93,6 +93,11 @@ export default function ProjectDetail() {
                     <h1 className="mb-3 text-2xl font-extrabold tracking-tight text-white md:text-[34px]">
                         {title}
                     </h1>
+                    {users && (
+                        <span className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-[13px] font-semibold text-accent">
+                            <FiUsers size={14} /> {t("PROJECT_USERS", { count: users })}
+                        </span>
+                    )}
                     <p className="mb-6 text-[13.5px] leading-[1.75] text-white/65 md:text-[15px]">
                         {desc}
                     </p>

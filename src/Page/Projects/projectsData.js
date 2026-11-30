@@ -111,34 +111,13 @@ export const TELEGRAM_CONTACT = "https://t.me/tohir_sadriddinov"
 
 export const PROJECTS = [
   {
-    id: "vira-ai",
-    categories: ["ai", "bot"],
-    img: viraAi,
-    titleKey: "PROJECT_VIRA_TITLE",
-    descKey: "PROJECT_VIRA_DESC",
-    link: TELEGRAM_CONTACT,
-    badge: "AI Built",
-    telegramContact: true,
-    highlights: ["AI Agent", "Gmail", "Telegram", "LinkedIn"],
-    stack: {
-      backend: [
-        "AI Agent", "LLM", "Tool calling", "Speech-to-Text", "Text-to-Speech",
-        "Scheduled reminders", "Word (.docx)", "Excel (.xlsx)", "Code generation",
-        "Meeting notes & summaries",
-      ],
-      services: [
-        "Gmail", "Telegram", "Phone calls", "SMS", "LinkedIn", "hh.uz", "Upwork",
-        "Google Calendar", "Google Meet / Zoom",
-      ],
-    },
-  },
-  {
     id: "uzfixcar",
     categories: ["web"],
     img: uzfixcar,
     titleKey: "PROJECT_UZFIXCAR_TITLE",
     descKey: "PROJECT_UZFIXCAR_DESC",
     link: "https://www.uzfixcar.com/login",
+    users: "50+",
     highlights: ["React", "React Native", "Node.js", "MongoDB"],
     stack: {
       web: [
@@ -169,6 +148,7 @@ export const PROJECTS = [
     titleKey: "PROJECT_UZFIXCAR_MOBILE_TITLE",
     descKey: "PROJECT_UZFIXCAR_MOBILE_DESC",
     link: "https://www.uzfixcar.com/",
+    users: "50+",
     highlights: ["React Native", "Expo", "TypeScript", "Zustand"],
     stack: {
       mobile: UZFIXCAR_MOBILE,
@@ -182,10 +162,33 @@ export const PROJECTS = [
     titleKey: "PROJECT_UZFIXCAR_BACKEND_TITLE",
     descKey: "PROJECT_UZFIXCAR_BACKEND_DESC",
     link: "https://www.uzfixcar.com/",
+    users: "50+",
     highlights: ["Node.js", "Express", "MongoDB", "Redis"],
     stack: {
       backend: UZFIXCAR_BACKEND,
       services: UZFIXCAR_SERVICES,
+    },
+  },
+  {
+    id: "vira-ai",
+    categories: ["ai", "bot"],
+    img: viraAi,
+    titleKey: "PROJECT_VIRA_TITLE",
+    descKey: "PROJECT_VIRA_DESC",
+    link: TELEGRAM_CONTACT,
+    badge: "AI Built",
+    telegramContact: true,
+    highlights: ["AI Agent", "Gmail", "Telegram", "LinkedIn"],
+    stack: {
+      backend: [
+        "AI Agent", "LLM", "Tool calling", "Speech-to-Text", "Text-to-Speech",
+        "Scheduled reminders", "Word (.docx)", "Excel (.xlsx)", "Code generation",
+        "Meeting notes & summaries",
+      ],
+      services: [
+        "Gmail", "Telegram", "Phone calls", "SMS", "LinkedIn", "hh.uz", "Upwork",
+        "Google Calendar", "Google Meet / Zoom",
+      ],
     },
   },
   {

@@ -6,7 +6,7 @@ import { FaGithub, FaGitlab, FaLinkedin, FaInstagram } from 'react-icons/fa'
 import { FaJs, FaReact } from 'react-icons/fa'
 import {
     SiTailwindcss, SiNextdotjs, SiTypescript, SiExpress, SiPrisma, SiMongodb,
-    SiReactquery, SiDocker, SiPostgresql, SiRedis,
+    SiReactquery, SiDocker, SiPostgresql, SiRedis, SiPython,
 } from 'react-icons/si'
 import { TbBrandNodejs, TbBrandReactNative } from 'react-icons/tb'
 import profileImg from '../../assets/img/homePage.webp'
@@ -22,6 +22,9 @@ import { useReveal } from '@/hooks/useReveal'
 const GitHubStats = lazy(() => import('@/components/GitHubStats/GitHubStats'))
 
 const techStack = [
+    { icon: <SiPython size={22} />,           name: 'Python',       color: '#4b8bbe' },
+    { icon: <TbBrandNodejs size={22} />,      name: 'Node.js',      color: '#68a063' },
+    { icon: <SiExpress size={22} />,          name: 'Express',      color: 'var(--color-white)' },
     { icon: <FaJs size={22} />,               name: 'JavaScript',   color: '#f7df1e' },
     { icon: <SiTypescript size={22} />,       name: 'TypeScript',   color: '#3178c6' },
     { icon: <FaReact size={22} />,            name: 'React',        color: '#61dafb' },
@@ -29,8 +32,6 @@ const techStack = [
     { icon: <TbBrandReactNative size={22} />, name: 'React Native', color: '#61dafb' },
     { icon: <SiReactquery size={22} />,       name: 'TanStack',     color: '#ff4154' },
     { icon: <SiTailwindcss size={22} />,      name: 'Tailwind',     color: '#38bdf8' },
-    { icon: <TbBrandNodejs size={22} />,      name: 'Node.js',      color: '#68a063' },
-    { icon: <SiExpress size={22} />,          name: 'Express',      color: 'var(--color-white)' },
     { icon: <SiPostgresql size={22} />,       name: 'PostgreSQL',   color: '#336791' },
     { icon: <SiPrisma size={22} />,           name: 'Prisma',       color: '#5a67d8' },
     { icon: <SiMongodb size={22} />,          name: 'MongoDB',      color: '#47a248' },
@@ -114,6 +115,10 @@ export default function Home() {
                             {t("ROLE_TITLE")}
                         </span>
                     </h1>
+
+                    <p className="mb-3 text-[13px] font-bold tracking-wide text-accent md:text-[15px]">
+                        {t("ROLE_SPECIALTIES")}
+                    </p>
 
                     <p className="mb-6 text-[clamp(0.85rem,0.8rem+0.3vw,1rem)] leading-[1.75] text-white/60">
                         {t("I")}
@@ -238,7 +243,7 @@ export default function Home() {
                 <div ref={marqueeRef} data-reveal="" data-reveal-variant="blur" className="flex flex-col gap-3">
                     <MarqueeRow items={techStack} />
                     {/* Second row runs the other way, starting from the middle of the list. */}
-                    <MarqueeRow items={[...techStack.slice(7), ...techStack.slice(0, 7)]} reverse hidden />
+                    <MarqueeRow items={[...techStack.slice(8), ...techStack.slice(0, 8)]} reverse hidden />
                 </div>
             </div>
 

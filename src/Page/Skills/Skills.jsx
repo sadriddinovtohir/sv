@@ -9,7 +9,7 @@ import { useReveal } from '@/hooks/useReveal'
 import { FaHtml5, FaJs, FaReact, FaGithub, FaGitlab } from 'react-icons/fa'
 import {
     SiTailwindcss, SiNextdotjs, SiTypescript, SiRedux,
-    SiReactquery, SiVercel, SiShadcnui, SiAntdesign, SiMui, SiOpenai,
+    SiReactquery, SiVercel, SiShadcnui, SiAntdesign, SiMui, SiOpenai, SiPython,
 } from 'react-icons/si'
 import {
     MdAutoAwesome,
@@ -19,9 +19,13 @@ import {
     SiPostgresql, SiPrisma, SiRedis, SiSwagger, SiDocker, SiExpress,
     SiMongodb, SiRender, SiGithubactions,
 } from 'react-icons/si'
-import { TbBrandNodejs, TbShieldLock, TbBrandReactNative, TbPlugConnected, TbBuildingSkyscraper, TbTopologyStar3 } from 'react-icons/tb'
+import { TbBrandNodejs, TbShieldLock, TbBrandReactNative, TbPlugConnected, TbBuildingSkyscraper, TbTopologyStar3, TbRobot, TbBrain, TbPrompt } from 'react-icons/tb'
 
 const skillIcons = {
+    'Python':                  <SiPython size={28} />,
+    'AI Agents':               <TbRobot size={28} />,
+    'LLM Integration':         <TbBrain size={28} />,
+    'Prompt Engineering':      <TbPrompt size={28} />,
     'HTML5':                   <FaHtml5 size={28} />,
     'CSS / Tailwind':          <SiTailwindcss size={28} />,
     'JavaScript':              <FaJs size={28} />,

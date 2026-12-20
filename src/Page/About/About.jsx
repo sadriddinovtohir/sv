@@ -18,8 +18,8 @@ const CODE = [
   [["const ", K], ["tohir", P], [" = {", K]],
   [["  role: ", P], ['"Software Engineer"', S], [",", K]],
   [["  based: ", P], ['"Tashkent, UZ"', S], [",", K]],
-  [["  stack: ", P], ["[", K], ['"React"', S], [", ", K], ['"Node.js"', S], [", ", K], ['"PostgreSQL"', S], ["],", K]],
-  [["  focus: ", P], ['"clean architecture"', S], [",", K]],
+  [["  stack: ", P], ["[", K], ['"Python"', S], [", ", K], ['"Node.js"', S], [", ", K], ['"React"', S], ["],", K]],
+  [["  focus: ", P], ['"Web · Mobile · AI"', S], [",", K]],
   [["  available: ", P], ["true", B], [",", K]],
   [["};", K]],
 ];

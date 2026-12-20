@@ -97,6 +97,7 @@ export default function Resume() {
             {SITE.name}
           </h1>
           <p className="text-aurora mt-0.5 text-lg font-bold print:text-[#3d6bff]">{t("ROLE_TITLE")}</p>
+          <p className="text-[13px] font-semibold text-white/70">{t("ROLE_SPECIALTIES")}</p>
           <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-[13px] text-white/70">
             {contacts.map((c) => (
               <li key={c.label} className="flex items-center gap-1.5">
